@@ -1,7 +1,7 @@
 ---
-title: "敢拥有得更少"
+title: "真正成熟是敢更少"
 date: 2026-12-16 11:50:00
-updated: 2026-12-16 11:50:00
+updated: 2026-12-16 12:05:00
 comments: true
 categories:
   - "生活随笔"
